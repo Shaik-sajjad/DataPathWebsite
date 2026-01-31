@@ -1,0 +1,8 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+body {
+  background-image: url("./assets/bg.jpg");
+}

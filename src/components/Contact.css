@@ -1,0 +1,243 @@
+.contact {
+  position: relative;
+  width: 100%;
+  background-color: rgb(var(--color_37));
+  padding: 0;
+  border-bottom: 1px solid beige;
+}
+
+.contact-column-strip {
+  position: relative;
+  width: 100%;
+}
+
+.contact-columns {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.contact-info-column {
+  flex: 0 0 50%;
+  /* background-color: rgb(var(--color_37)); */
+  background-color: rgb(65, 105, 225);
+  padding: 80px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-info-content {
+  width: 100%;
+  max-width: 500px;
+}
+
+.contact-heading {
+  font-size: 30px;
+  font-weight: bold;
+  font-family: helvetica-w01-roman, sans-serif;
+  line-height: normal;
+  letter-spacing: normal;
+  color: rgb(var(--color_11));
+  margin: 0 0 32px 0;
+}
+
+.contact-phone {
+  font-size: 13px;
+  font-weight: normal;
+  font-family: helvetica-w01-light, sans-serif;
+  line-height: normal;
+  color: rgb(var(--color_11));
+  margin: 0 0 16px 0;
+}
+
+.contact-email {
+  font-size: 13px;
+  font-weight: normal;
+  font-family: helvetica-w01-light, sans-serif;
+  line-height: normal;
+  color: rgb(var(--color_11));
+  margin: 0 0 32px 0;
+}
+
+.contact-email a {
+  color: rgb(var(--color_11));
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.contact-email a:hover {
+  opacity: 0.8;
+}
+
+.contact-social-bar {
+  margin-top: 24px;
+}
+
+.contact-social-bar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 16px;
+}
+
+.contact-social-bar li {
+  margin: 0;
+}
+
+.contact-social-bar a {
+  display: inline-block;
+  transition: opacity 0.3s ease;
+}
+
+.contact-social-bar a:hover {
+  opacity: 0.8;
+}
+
+.contact-social-bar img {
+  display: block;
+  width: 25px;
+  height: 25px;
+}
+
+.contact-form-column {
+  flex: 0 0 50%;
+  background-color: rgb(var(--color_36));
+  padding: 80px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-form-wrapper {
+  width: 100%;
+  max-width: 500px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-field label {
+  font-family: helvetica-w01-light, sans-serif;
+  font-size: 14px;
+  font-weight: normal;
+  color: rgb(var(--color_15));
+}
+
+.form-field .pUnTVX {
+  width: 100%;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid rgba(var(--color_15), 0.2);
+  border-radius: 2px;
+  font-family: helvetica-w01-light, sans-serif;
+  font-size: 16px;
+  background-color: rgb(var(--color_36));
+  color: rgb(var(--color_15));
+  transition: border-color 0.3s ease;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: rgb(var(--color_15));
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-family: helvetica-w01-light, sans-serif;
+}
+
+.form-button-wrapper {
+  margin-top: 8px;
+}
+
+.form-button-wrapper button {
+  padding: 14px 40px;
+  background-color: rgb(10, 16, 223);
+  color: rgb(var(--color_50));
+  border: 2px solid rgb(248, 248, 255);
+  border-radius: 30px;
+  font-family: helvetica-w01-roman, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form-button-wrapper button:hover {
+  background-color: rgb(10, 223, 42);
+  border-color: rgb(248, 248, 255);
+  color: rgb(248, 248, 255);
+}
+
+.success-message {
+  font-family: avenir-lt-w01_35-light1475496, avenir-lt-w05_35-light, sans-serif;
+  font-size: 14px;
+  color: rgb(var(--color_15));
+  margin-top: 16px;
+  padding: 16px;
+  background-color: rgba(76, 175, 80, 0.1);
+  border-radius: 4px;
+  animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive Styles */
+@media (max-width: 968px) {
+  .contact-columns {
+    flex-direction: column;
+  }
+
+  .contact-info-column,
+  .contact-form-column {
+    flex: 1;
+    padding: 60px 40px;
+  }
+
+  .contact-heading {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .contact-info-column,
+  .contact-form-column {
+    padding: 40px 24px;
+  }
+
+  .contact-heading {
+    font-size: 24px;
+  }
+
+  .contact-phone,
+  .contact-email {
+    font-size: 14px;
+  }
+}

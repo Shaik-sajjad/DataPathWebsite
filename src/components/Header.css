@@ -1,0 +1,170 @@
+:root {
+  --logo-width: 600px;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 20px 64px;
+  display: flex;
+  align-items: center;
+}
+
+.header {
+  width: 100%;
+}
+
+.nav {
+  width: 100%;
+}
+
+.nav-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* 👈 logo left, menu right */
+  padding: 0 24px;
+}
+
+.logo {
+  flex-shrink: 0;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 24px;
+  /* spacing between menu items */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+
+.logo-link {
+  --brwt: 0px;
+  --brwb: 1px;
+  --bg-scrl: var(--color_11);
+  --backdrop-filter: none;
+  --alpha-bg-scrl: 1;
+  --padding: 0px;
+  --margin: 0px;
+  --firstChildMarginTop: -1px;
+  --lastChildMarginBottom: -1px;
+  --direction: ltr;
+  direction: ltr;
+  --brw: 0px;
+  --brd: var(--color_15);
+  --rd: 0px;
+  --shd: none;
+  --alpha-brd: 1;
+  --alpha-bg: 1;
+  --bg: var(--color_11);
+  --boxShadowToggleOn-shd: none;
+  --bg-overlay-color: transparent;
+  --bg-gradient: none;
+  --column-width: 980px;
+  --column-flex: 980;
+  pointer-events: auto;
+  --contentPaddingLeft: 0px;
+  --contentPaddingRight: 0px;
+  --contentPaddingTop: 0px;
+  --contentPaddingBottom: 0px;
+  --height: 40px;
+  --width: 174px;
+  background: transparent;
+  border: 0;
+  margin: 0;
+  outline: 0;
+  padding: 0;
+  vertical-align: baseline;
+  cursor: pointer;
+  text-decoration: none;
+  box-sizing: border-box;
+  height: 100%;
+  width: 100%;
+  display: block;
+  overflow: hidden;
+}
+
+.logo-image {
+  width: 600px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .logo-image {
+    width: 200px;
+  }
+}
+
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  float: right;
+}
+
+.nav-menu li {
+  margin: 0;
+}
+
+.nav-menu a {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #333;
+}
+
+@media (max-width: 968px) {
+  .nav-container {
+    padding: 16px 32px;
+  }
+
+  .nav-menu {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    padding: 16px 24px;
+    gap: 16px;
+  }
+
+  .nav-menu {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
